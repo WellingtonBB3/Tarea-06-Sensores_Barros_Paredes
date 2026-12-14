@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_dark"
+    android:fillViewport="true"
+    tools:context=".ProximityActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageView
+            android:id="@+id/img_sensor"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:layout_marginBottom="16dp"
+            android:adjustViewBounds="true"
+            android:contentDescription="@string/titulo_proximidad"
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/sensorproximidad" />
+
+        <TextView
+            android:id="@+id/txt_titulo"
+            style="@style/Titulo_sensor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/titulo_proximidad" />
+
+        <TextView
+            android:id="@+id/txt_subtitulo"
+            style="@style/Subtitulo_sensor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="16dp"
+            android:text="@string/subtitulo_proximidad" />
+
+        <TextView
+            android:id="@+id/txt_distancia"
+            style="@style/Texto_valor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="@string/init_proximidad_distancia" />
+
+        <TextView
+            android:id="@+id/txt_estado"
+            style="@style/Texto_estado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="@string/esperando_sensor" />
+
+        <Button
+            android:id="@+id/btn_volver"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/btn_proximidad"
+            android:text="@string/btn_volver_text"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+</ScrollView>

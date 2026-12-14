@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Administración de Sensores</string>
+    <string name="title_acelerometro">Acelerómetro - Movimiento</string>
+    <string name="title_proximidad">Sensor de Proximidad</string>
+    <string name="title_giroscopio">Giroscopio - Nivelador</string>
+
+    <string name="main_titulo">ADMINISTRACIÓN DE SENSORES</string>
+    <string name="main_subtitulo">Seleccione el sensor que desea probar:</string>
+    <string name="btn_acelerometro_text">1. Detector de Movimientos\n(Acelerómetro)</string>
+    <string name="btn_proximidad_text">2. Detector de Proximidad\n(Sensor de Proximidad)</string>
+    <string name="btn_giroscopio_text">3. Nivelador Digital\n(Giroscopio)</string>
+
+    <string name="titulo_acelerometro">DETECTOR DE MOVIMIENTOS</string>
+    <string name="subtitulo_acelerometro">Sensor: Acelerómetro</string>
+    <string name="init_acelerometro_valores">Eje X: 0.00 m/s²\nEje Y: 0.00 m/s²\nEje Z: 0.00 m/s²</string>
+
+    <string name="titulo_proximidad">DETECTOR DE PROXIMIDAD</string>
+    <string name="subtitulo_proximidad">Sensor: Proximidad</string>
+    <string name="init_proximidad_distancia">Distancia: -- cm</string>
+
+    <string name="titulo_giroscopio">NIVELADOR DIGITAL</string>
+    <string name="subtitulo_giroscopio">Sensor: Giroscopio</string>
+    <string name="init_giroscopio_valores">Pitch (Inclinación Y): 0.0°\nRoll (Inclinación X): 0.0°\n\nVelocidad Angular:\nX: 0.00 | Y: 0.00 | Z: 0.00 rad/s</string>
+
+    <string name="esperando_sensor">Esperando sensor...</string>
+    <string name="btn_calibrar_text">Calibrar Nivel (0°)</string>
+    <string name="btn_volver_text">Volver al Menú Principal</string>
+</resources>
